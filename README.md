@@ -6,9 +6,9 @@ Formula 1 Game & Watch is a small, fictive formula 1 game & watch style lcd game
 ## Screenshots
 The browser build, at twice the game's own 128x128:
 
-| Title screen | In game |
-| --- | --- |
-| ![Formula1 title screen](metadata/screenshots/title.png) | ![Formula1 in game](metadata/screenshots/ingame.png) |
+| Title screen | In game | Box art |
+| --- | --- | --- |
+| ![Formula1 title screen](metadata/screenshots/title.png) | ![Formula1 in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Formula1 box art" width="256"> |
 
 ## Playing the Game
 The aim of the game, is to avoid hitting other traffic coming down the screen, you do this by moving your car on the bottom left or right. 
