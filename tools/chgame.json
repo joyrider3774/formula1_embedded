@@ -8,5 +8,11 @@
   "license": "MIT",
   "url": "https://github.com/joyrider3774/formula1_embedded",
   "sourceUrl": "https://github.com/joyrider3774/formula1_embedded",
-  "sdcard": "sdcard"
+  "sdcard": "sdcard",
+  "buttons": [
+    {"control": "Left", "action": "Move left"},
+    {"control": "Right / B", "action": "Move right"},
+    {"control": "Any button", "action": "Start a new game"},
+    {"control": "Hold START", "action": "Back to game menu"}
+  ]
 }
