@@ -10,6 +10,11 @@ The browser build, at twice the game's own 128x128:
 | --- | --- | --- |
 | ![Formula1 title screen](metadata/screenshots/title.png) | ![Formula1 in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Formula1 box art" width="256"> |
 
+## Gameplay video
+[metadata/video/gameplay.mp4](metadata/video/gameplay.mp4) shows a while of driving, with sound. It was recorded
+from the [Mote port](https://github.com/joyrider3774/mote_games/tree/master/formula1) of Formula 1 for the Thumby Color, in
+Mote Studio's emulator, at 512x512 (four times the game's 128x128).
+
 ## Playing the Game
 The aim of the game, is to avoid hitting other traffic coming down the screen, you do this by moving your car on the bottom left or right. 
 
